@@ -1,10 +1,9 @@
-category,model,specification,price_summer_2023_rub,price_winter_2024_rub,price_nov_2026_rub,growth_rub,growth_percent,source
-SSD,Kingston NV2 / NV3,1TB M.2 PCIe 4.0 NVMe,3950,7199,8499,4549,115.16,DNS / TrendForce
-SSD,Crucial P3 / P3 Plus,1TB M.2 PCIe 4.0 NVMe,3800,6850,8200,4400,115.79,Ситилинк / DNS
-SSD,Samsung 980 / 990 Pro,1TB M.2 PCIe 4.0 NVMe,7600,12990,14990,7390,97.24,DNS / Ретейл
-SSD,Kingston KC3000,2TB M.2 PCIe 4.0 NVMe,11800,19900,24500,12700,107.63,DNS
-SSD,ADATA Legend 800,512GB M.2 NVMe,2350,4200,5100,2750,117.02,DNS / Маркетплейсы
-RAM,Kingston FURY Beast DDR4,16GB (2x8GB) 3200MHz,3490,5600,13900,10410,298.28,DNS / PCStonks
-RAM,G.Skill Ripjaws V DDR4,32GB (2x16GB) 3600MHz,6700,10400,19800,13100,195.52,DNS
-RAM,Kingston FURY Beast DDR5,32GB (2x16GB) 5600/6000MHz,9400,15490,21490,12090,128.62,DNS / TrendForce
-RAM,Corsair Vengeance DDR5,32GB (2x16GB) 6000MHz CL30,10800,17200,23900,13100,121.30,Ситилинк / DNS
+category,model,sku_or_spec,price_2023_rub,price_nov_2026_rub,growth_rub,growth_percent,multiplier,source
+SSD,Kingston NV2 / NV3 1 ТБ,SNV2S/1000G -> SNV3S/1000G (PCIe 4.0),4900,15990,11090,226.3,3.26x,Ситилинк / ДНС (2023-2026)
+SSD,Samsung 980 / 990 Pro 1 ТБ,MZ-V9P1T0BW (PCIe 4.0 без радиатора),11000,26990,15990,145.4,2.45x,Ситилинк / 3DNews (2023-2026)
+SSD,Samsung 990 Pro 2 ТБ,MZ-V9P2T0BW (PCIe 4.0 без радиатора),20000,41990,21990,110.0,2.10x,Ситилинк / ДНС (2023-2026)
+SSD,Kingston KC3000 2 ТБ,SKC3000D/2048G (PCIe 4.0 x4),20000,42799,22799,114.0,2.14x,ДНС / Ситилинк (2023-2026)
+RAM,Kingston FURY Beast DDR4 8 ГБ,KF432C16BB/8 (3200 МГц),2600,9900,7300,280.8,3.81x,Ситилинк / ДНС (2023-2026)
+RAM,Kingston FURY Beast DDR4 16 ГБ,KF432C16BB/16 (3200 МГц),4200,23990,19790,471.2,5.71x,Ситилинк (клубная 23950 до 27990)
+RAM,Kingston FURY Beast DDR4 32 ГБ,KF432C16BB/32 (3200 МГц),7500,51700,44200,589.3,6.89x,Ситилинк (от 51700 до 55500)
+RAM,Kingston FURY Beast DDR5 32 ГБ,5600-6000 МГц (1x32 или 2x16 ГБ),12500,62700,50200,401.6,5.02x,Ситилинк / 3DNews (до 68990)
