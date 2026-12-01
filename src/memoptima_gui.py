@@ -1,7 +1,8 @@
 """
-MemOptima GUI - Графический комплекс оптимизации оперативной памяти и SSD
-Автор проекта: Алиев Марат, группа РУП-8
-Научный руководитель: Худошина Мария Андреевна
+MemOptima GUI - Программа оптимизации оперативной памяти и SSD
+Индивидуальный проект по информатике
+Выполнил: Алиев Марат, группа РУП-8
+Руководитель: Худошина Мария Андреевна
 Дата: Ноябрь 2026 г.
 """
 
@@ -112,7 +113,7 @@ class MemOptimaApp(tk.Tk):
         title_label = tk.Label(self, text="⚡ MemOptima System Optimizer", font=("Segoe UI", 16, "bold"), fg="#89B4FA", bg="#1E1E2E")
         title_label.pack(pady=(15, 5))
         
-        sub_label = tk.Label(self, text="Программный ответ на кризис цен на SSD и RAM\nАвтор: Алиев Марат (РУП-8) | Науч. рук.: Худошина М.А.", font=("Segoe UI", 9), fg="#A6ADC8", bg="#1E1E2E")
+        sub_label = tk.Label(self, text="Индивидуальный проект по информатике\nВыполнил: Алиев Марат (РУП-8) | Руководитель: Худошина М.А.", font=("Segoe UI", 9), fg="#A6ADC8", bg="#1E1E2E")
         sub_label.pack(pady=(0, 15))
         
         # RAM Stats Frame

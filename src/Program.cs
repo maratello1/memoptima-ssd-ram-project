@@ -6,12 +6,12 @@ namespace MemOptima
     {
         static void Main(string[] args)
         {
-            Console.Title = "MemOptima - Комплекс оптимизации ОЗУ и SSD | Алиев Марат (РУП-8)";
+            Console.Title = "MemOptima - Оптимизация ОЗУ и SSD | Алиев Марат (РУП-8)";
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("==================================================================");
-            Console.WriteLine("            MEMOPTIMA: SYSTEM RESOURCE OPTIMIZATION              ");
-            Console.WriteLine("     Проект по исследованию подорожания памяти (SSD & RAM)        ");
-            Console.WriteLine("     Автор: Алиев Марат, РУП-8 | Науч. рук.: Худошина М.А.       ");
+            Console.WriteLine("            MEMOPTIMA: ОПТИМИЗАЦИЯ ОЗУ И SSD                    ");
+            Console.WriteLine("         Индивидуальный проект по информатике                     ");
+            Console.WriteLine("     Выполнил: Алиев Марат, РУП-8 | Рук.: Худошина М.А.          ");
             Console.WriteLine("==================================================================");
             Console.ResetColor();
 
